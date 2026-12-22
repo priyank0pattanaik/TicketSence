@@ -1,0 +1,7 @@
+openai
+datasets
+fastapi[standard]
+httpx
+pydantic
+python-dotenv
+ipykernel

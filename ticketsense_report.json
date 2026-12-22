@@ -1,0 +1,62 @@
+{
+  "project": "TicketSense",
+  "date": "2026-12-08",
+  "classifier": {
+    "model": "openai/gpt-oss-20b",
+    "version": "v2-fewshot",
+    "test_n": 60,
+    "test_accuracy": 0.95,
+    "invalid_rate": 0.0,
+    "needs_human_rate": 0.2167,
+    "tokens_per_ticket": 694.0,
+    "median_latency_ms": 511.4,
+    "cost_per_1k_usd": 0.1265,
+    "per_category": {
+      "ORDER": 1.0,
+      "REFUND": 0.9167,
+      "SHIPPING": 1.0,
+      "DELIVERY": 0.75,
+      "CANCEL": 1.0,
+      "OTHER": 1.0
+    }
+  },
+  "agent": {
+    "model": "openai/gpt-oss-120b",
+    "agent_set_n": 32,
+    "action_accuracy": 0.8438,
+    "grounded_rate": 1.0,
+    "avg_steps": 1.0,
+    "issues": [
+      {
+        "ticket_id": "A09",
+        "gold": "CANCEL_ORDER",
+        "pred": "SHARE_STATUS",
+        "bad_facts": []
+      },
+      {
+        "ticket_id": "A11",
+        "gold": "CANCEL_ORDER",
+        "pred": "SHARE_STATUS",
+        "bad_facts": []
+      },
+      {
+        "ticket_id": "A14",
+        "gold": "OFFER_RETURN",
+        "pred": "START_REFUND",
+        "bad_facts": []
+      },
+      {
+        "ticket_id": "A30",
+        "gold": "SHARE_STATUS",
+        "pred": "ESCALATE",
+        "bad_facts": []
+      },
+      {
+        "ticket_id": "A31",
+        "gold": "SHARE_STATUS",
+        "pred": "ESCALATE",
+        "bad_facts": []
+      }
+    ]
+  }
+}
